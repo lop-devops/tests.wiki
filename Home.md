@@ -8,7 +8,7 @@ Refer to our [README](https://github.com/open-power-host-os/tests/blob/master/RE
 ## ISSUES & LIMITATIONS:
 Refer to the [Issues](https://github.com/open-power-host-os/tests/issues) section of this repository for currently known issues and limitations.
 
-Each known issue should include the below information to help make it as useful as possible:
+Each issue should include the below information to help make it as useful as possible:
 *  Issue/Limitation Description
 *  Reason/Root Cause for Failure (once known)
 *  Testcases affected 
