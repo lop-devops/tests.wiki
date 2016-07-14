@@ -1,3 +1,4 @@
+# Welcome to the OpenPOWER Host OS Tests Wiki!
 
 ## OVERVIEW:
     Refer to our [README](https://github.com/open-power-host-os/tests/blob/master/README) first for details on the purpose and use of this test suite.
