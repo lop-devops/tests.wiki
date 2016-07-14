@@ -5,6 +5,8 @@
 Refer to our [README](https://github.com/open-power-host-os/tests/blob/master/README) first for details on the purpose and use of this test suite.
 
 
+***
+
 ## ISSUES & LIMITATIONS:
 Refer to the [Issues](https://github.com/open-power-host-os/tests/issues) section of this repository for currently known issues and limitations.
 
@@ -25,3 +27,5 @@ If you have a question to help clarify the use of the test suite, please open a 
 *  State your question
 *  Provide any supporting links, code sections/references, etc. possible to help explain your question.
 
+
+***
